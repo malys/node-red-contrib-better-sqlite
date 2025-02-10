@@ -1,3 +1,4 @@
+#!/bin/xonsh
 source /etc/xonshrc
 
 print($INPUT)
